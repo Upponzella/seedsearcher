@@ -22,7 +22,7 @@ Ein Python-Tool zur automatischen Suche nach BIP39 Seeds (12 oder 24 Wörter) au
 
 1. **Repository klonen:**
 ```bash
-git clone https://github.com/IHR_USERNAME/seedsearcher.git
+git clone https://github.com/Upponzella/seedsearcher.git
 cd seedsearcher
 ```
 
