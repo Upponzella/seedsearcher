@@ -1,0 +1,10 @@
+# Seed Searcher - Python Dependencies
+# This project uses only standard library modules, so no external dependencies are required
+
+# Python version requirement
+# Python >= 3.6
+
+# No external packages needed - all functionality uses standard library:
+# - os, sys, re, time, pathlib, typing
+# - concurrent.futures (for multithreading)
+# - threading (for progress updates)
