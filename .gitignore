@@ -139,8 +139,8 @@ dmypy.json
 Thumbs.db
 
 # Project specific
-temp_build/
-build/
-dist/
-*.exe
+# temp_build/  # Commented out to include build outputs
+# build/       # Commented out to include build outputs  
+# dist/        # Commented out to include build outputs
+# *.exe        # Commented out to include executables
 seed_found.txt
